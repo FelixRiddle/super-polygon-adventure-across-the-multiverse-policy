@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Super Polygon Adventure: Across the Multiverse — Official Page &amp; Privacy</title>
+  <meta name="description" content="Official GitHub Pages hub and Google Play Privacy Policy for Super Polygon Adventure: Across the Multiverse by Federico Dueñas." />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #070d1a;
+      --surface: #0f172a;
+      --surface-soft: #16223b;
+      --border: rgba(56, 189, 248, 0.24);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --amber: #fbbf24;
+      --amber-text: #0f172a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #102142 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(7, 13, 26, 0.85);
+      backdrop-filter: blur(8px);
+    }
+
+    .nav-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1rem;
+      color: #ffffff;
+      text-decoration: none;
+      letter-spacing: 0.01em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent);
+    }
+
+    main {
+      flex: 1;
+      max-width: 900px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 40px 24px 56px;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 32px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.7rem, 3.2vw, 2.35rem);
+      line-height: 1.2;
+      color: #ffffff;
+    }
+
+    .subtitle {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 1.02rem;
+      max-width: 68ch;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--amber);
+      color: var(--amber-text);
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 11px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.06);
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 11px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .grid {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      color: #ffffff;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .meta-line {
+      margin-top: 10px;
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    .meta-line a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .meta-line a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 20px 24px;
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="./index.html">Super Polygon Adventure</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="active" href="./index.html">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="eyebrow">Official Support &amp; Store Documentation</span>
+      <h1>Super Polygon Adventure: Across the Multiverse</h1>
+      <p class="subtitle">
+        A cross-platform 3D arcade platformer featuring 55 handcrafted levels across five biomes,
+        built with Rust and Bevy for Android, Windows, Linux, and iOS.
+      </p>
+      <div class="cta-row">
+        <a class="btn-primary" href="./privacy.html">Read Privacy Policy</a>
+        <a class="btn-secondary" href="mailto:fenix.34784@gmail.com">Contact Developer</a>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Highlights">
+      <article class="card">
+        <h2>55 Handcrafted Levels</h2>
+        <p>
+          Progress from introductory static tutorials through Standard, Mire, Icy, Obsidian, and
+          groundless Cloud worlds with moving ferries, crumbling ledges, bounce pads, and frost slides.
+        </p>
+      </article>
+      <article class="card">
+        <h2>Privacy &amp; Transparency</h2>
+        <p>
+          Game saves stay locally on your device with zero account sign-in required. View complete
+          disclosures for Google AdMob and Google Play Billing on the Privacy Policy page.
+        </p>
+        <p class="meta-line"><a href="./privacy.html">Open Privacy Policy &rarr;</a></p>
+      </article>
+      <article class="card">
+        <h2>Developer &amp; Support</h2>
+        <p>
+          Created by Federico Dueñas (Made in Argentina). For Android store support, bug reports, or
+          privacy inquiries, reach out directly by email.
+        </p>
+        <p class="meta-line">
+          <a href="mailto:fenix.34784@gmail.com">fenix.34784@gmail.com</a>
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Federico Dueñas &middot; Super Polygon Adventure: Across the Multiverse &middot;
+    <a href="./privacy.html">Privacy Policy</a>
+  </footer>
+</body>
+</html>
